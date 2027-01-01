@@ -6,8 +6,6 @@
 
 ![Final title screen of Scrapping by — weathered MK-0 loader under a moonlit wasteland sky with the clean military stencil wordmark](./devlog_images/12_final_title_screen.jpg)
 
-This is the day-by-day build log of **Scrapping by**. Nothing is smoothed over into a clean marketing timeline—every day records what we built, what broke in playtesting, what we threw out or rolled back, and why we changed course.
-
 ---
 
 ## 2026-12-16 — Day 1: Scope Pivot, First Vertical Slice & Compressing Tripo Meshes by 95.6%
